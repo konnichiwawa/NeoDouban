@@ -1,55 +1,49 @@
-# NeoDouban v2.0 — PostgreSQL 数据库增强包
+# NeoDouban v2.0 — 已有 v1.0 项目的增量升级说明
 
-**本包是增量补丁，不是新的完整项目。** 先前 v1.0 及数据补充包已安装、本机 10 部电影/30 条历史短评已导入时适用。
+本文件仅供**已经安装 v1.0 并希望保留原业务数据库**的使用者参考。本 GitHub 仓库已整合 v1.0、数据补充和 v2.0 增强文件；全新安装请直接阅读 [主 README](README.md)，无需额外下载旧补丁。
 
-## 一、本机升级（仅需一个命令）
+## 1. 升级现有项目
 
-1. 停止运行中的 Flask（终端 Ctrl+C），保留 PostgreSQL 服务运行。
-2. 解压 ZIP **到已有内层 NeoDouban 项目根目录**（含 requirements.txt、run.py、.env）。合并目录；仅 tests/conftest.py 是既有同名文件，需要覆盖，使 50 项原有测试也在 v2.0 schema 上执行；README.md 更新版本说明。不要重建库、不要覆盖 .env 或重新导入数据。
-3. 已有专用空库 neodouban_test（用户原已创建）。如果没有，使用 pgAdmin 或 psql 连接 postgres 创建空库，禁止清空已有数据。
-4. VSCode PowerShell：
+1. 停止正在运行的 Flask（终端 Ctrl+C），保留 PostgreSQL 服务。
+2. 确认项目文件为完整 v2.0 版本，并保留本机 .env；不得重建已有 neodouban 数据库。
+3. 如果尚未导入历史归档补充数据，且原业务库已包含 10 部电影，在项目目录激活环境后运行 `python scripts/apply_data_supplement.py`。此前已补充完成的用户可跳过该步骤。
+4. 使用 pgAdmin 连接维护库 postgres，如果没有专用测试库则单独执行 `CREATE DATABASE neodouban_test;`。测试库 public schema 不应含有业务表，不清空既有数据。
+5. 在 VSCode PowerShell 执行：
 
 ```powershell
 conda activate neodouban
-python scripts/run_v2_acceptance.py
-```
-
-脚本依次检查专用测试数据库、事务化增量升级、只读 SQL 查询核验、全部 pytest、独立性能实验，保存本机文件 results/v2_local_*。不会将合成数据写入正式库。pg_trgm 不可用或权限不足时明确报告 GIN 跳过，普通搜索继续使用；如需要 GIN，请检查 PostgreSQL 安装中的 contrib/扩展权限，切勿下载随意来源的 DLL。
-
-完成后：
-
-```powershell
-python run.py
-```
-
-网站原 API 功能及业务数据不变。新增设计主要通过 PostgreSQL 数据库、只读查询和测试展示，不要求前端复杂化。
-
-## 二、从最终仓库全新复现（其他同学/助教）
-
-在全新的空数据库 neodouban 和 neodouban_test 上，配置 .env（见 .env.example，不提交真实密码），先安装 requirements.txt，再依次执行：
-
-```powershell
 python scripts/check_db.py
-python scripts/init_db.py
-python scripts/import_data.py
-python scripts/apply_data_supplement.py
 python scripts/run_v2_acceptance.py
+```
+
+该脚本安全检查库名、执行事务化增量迁移、只读审计、72 项测试及合成性能实验；不会将合成数据写入演示库或清空现有用户记录。pg_trgm 可用时建立 GIN 索引，缺少扩展或权限时报告跳过，原有搜索仍可使用。
+
+只需进行数据库增量迁移而不做测试时，可执行 `python scripts/upgrade_database.py`（需要完成示例数据导入）。已有业务库不执行 `scripts/init_db.py`。
+
+升级完毕后运行：
+
+```powershell
 python run.py
 ```
 
-如果正式库已存在，**不得执行 init_db.py 重建**。原始清洗后的 movies.json 应为补充后的 10 部完整电影。导入脚本可重复；补充脚本和升级脚本也可重复执行。直接访问豆瓣详情页曾遭 302；简介和短评是历史档案整理结果，不冒充本次爬取。见 docs/DATA_SUPPLEMENT.md 和数据证据 JSON。
+## 2. 增强实现与验收
 
-## 三、文件说明
+| 增强内容 | 代码 / 文档 |
+| --- | --- |
+| 3 张来源证据表、3 个新增普通视图、3 个 B-tree 与可选 GIN | [增量 SQL](database/upgrade_v2.sql) · [迁移脚本](scripts/upgrade_database.py) |
+| CTE、窗口排名、来源区分、一致性核验 | [只读查询脚本](scripts/query_database_v2.py) |
+| B-tree / GIN / 普通与物化视图性能实验 | [性能实验脚本](scripts/benchmark_database_v2.py) |
+| 22 项增强测试及 50 项原基础测试回归 | [数据库专项测试](tests/test_database_v2.py) · [基础测试](tests/test_system.py) |
 
-- database/upgrade_v2.sql：3 张源证据表、3 个新增视图、3 个普通索引及 review 归属约束触发器。
-- scripts/upgrade_database.py：原数据核验、事务迁移、可选 GIN 索引、去重回填；没有 DROP TABLE。
-- scripts/query_database_v2.py：CTE、窗口排名、多表连接、评分来源/一致性验证。
-- scripts/benchmark_database_v2.py：20k/200k 评分与 30k/100k 片名合成样本；7 次测量中位数，EXPLAIN ANALYZE BUFFERS，普通视图/物化视图对比（仅实验）。
-- tests/test_database_v2.py 与 tests/conftest.py：新增 22 个测试项、原有 50 项在迁移后的结构执行。
-- docs/DATABASE_DESIGN_V2.md + ER_DIAGRAM_V2.png/svg/dot：最新版完整 14 张表的数据字典和关系图，替代旧版数据库设计说明。
-- docs/TEST_REPORT_V2.md：最新版测试用例输入、期望、实际结果。
-- docs/DATABASE_EXPERIMENTS_V2.md：真实独立环境实验结果和解释。
-- docs/AI_USAGE_V2.md：v2.0 实际 AI 使用过程及问题修复。
-- results/v2_*：AI 独立环境实验和实际测试，v2_local_* 是你执行后生成的 Windows 本机结果，不要混淆。
+本机已于 2026-12-19 完成 Windows PostgreSQL 14.24 全套验收：72/72 通过（65.29 秒），14 张表、5 个视图、GIN 已启用，1 批/10 条电影证据/30 条短评证据。历史独立 Linux PostgreSQL 16.2 结果保留作开发记录，不能和本机日志混淆。
 
-最终报告需更新数据库设计与测试章节。原项目完成报告为待验收稿，不能直接当最终报告提交；必须填真实仓库链接、本人审核与修改说明，保留数据来源限制。
+- [最新数据库设计与本机性能分析](docs/DATABASE_DESIGN_V2.md)
+- [最新测试用例文档](docs/TEST_REPORT_V2.md)
+- [本机迁移日志](results/v2_local_migration.txt)
+- [本机测试结果](results/v2_local_test_results.txt)
+- [本机查询审计](results/v2_local_query_audit.json)
+- [本机性能实验](results/v2_local_benchmark.json)
+- [数据来源及限制](docs/DATA_SUPPLEMENT.md)
+- [数据库增强阶段 AI 使用过程](docs/AI_USAGE_V2.md)
+
+旧版补充说明和报告草稿保留为历史开发材料。正式提交以主 README 导航的最新文档及水杉最终项目报告为准。
