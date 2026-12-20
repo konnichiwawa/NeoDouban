@@ -1,0 +1,7 @@
+2026-12-18 development and debugging (actual observations)
+1. pgserver.get_server() default tried AF_UNIX and failed PermissionError: [Errno 1] Operation not permitted. Native PostgreSQL 16.2 subsequently ran over 127.0.0.1 TCP with unix_socket_directories empty.
+2. First real initialization: psycopg.ProgrammingError: only '%s', '%b', '%t' are allowed as placeholders, got '%k'. Cause: starter indexes.sql comment contained percent-delimited ILIKE example and exec_driver_sql sent an empty parameter object. Removed ambiguous comment and used no_parameters=True for trusted DDL file batches. Subsequent init and import passed.
+3. Second pytest run: 35 passed, 5 failed, TypeError: create_app.<locals>.rows() got multiple values for argument 'q'. Search passed q as bound parameter while rows SQL argument also named q. Renamed first argument to statement in all query helpers. Third run: 40 passed. Added 10 further tests; final run: 50 passed.
+4. Benchmark first version used SQL modulo % with exec_driver_sql and again caused incomplete placeholder. Replaced with SQL mod() function; benchmark executed.
+5. Browser smoke attempt: Playwright TargetClosedError; chromium wrapper reported /usr/lib/chromium/chromium not found. API/static GET tested; interactive browser acceptance remains pending unless a later captured proof exists.
+6. Douban subject request 302: stopped direct detail crawl. Public listing crawl independently succeeded for 10 films and was imported twice with unchanged counts. Missing source reviews/synopses explicitly retained; not fabricated.

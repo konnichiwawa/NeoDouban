@@ -1,0 +1,8 @@
+Stopped without bypass: redirect or block: 302
+Traceback (most recent call last):
+  File "/workspace/scratch/77a4e5e64719/NeoDouban/scripts/crawl_douban.py", line 65, in <module>
+    crawl(args.limit,args.out)
+  File "/workspace/scratch/77a4e5e64719/NeoDouban/scripts/crawl_douban.py", line 60, in crawl
+    if not results: raise RuntimeError('no records fetched')
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: no records fetched

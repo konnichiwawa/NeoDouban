@@ -1,0 +1,10 @@
+{
+  "algorithm": "SHA-256",
+  "note": "原档案本地下载文件的哈希；原档案未随包分发。",
+  "sha256": {
+    "items.json": "d036351c5f918ac7528f8a602e6b6ccc3ad5bad7e272c0382f84a167b8773e67",
+    "bawang.csv": "1a7152dd29e8cc132b74a5a9eaea9928b05204924c6d940758bfb794d49ed1a9",
+    "comment20.json": "644993598a433bee40d6d0f7a34ac0793426ab0a106951c3b9a4888347ade425",
+    "comment250.json": "305288a8e5f8d640d9a70d329994b7ed2bd04a11e84900e85a2ff041dba50530"
+  }
+}

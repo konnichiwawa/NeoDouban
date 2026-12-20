@@ -1,0 +1,118 @@
+/home/agent/.local/lib/python3.12/site-packages/platformdirs/api.py:443: RuntimeDirWarning: XDG_RUNTIME_DIR /home/agent/.local/run has mode 0755, not 0700, falling back to /tmp/runtime-1000
+  return Path(self.user_runtime_dir)
+The files belonging to this database system will be owned by user "agent".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "C".
+The default text search configuration will be set to "english".
+
+Data page checksums are disabled.
+
+fixing permissions on existing directory /tmp/neo-verify-0oalr2q3/pg ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... posix
+selecting default max_connections ... 100
+selecting default shared_buffers ... 128MB
+selecting default time zone ... America/Los_Angeles
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+syncing data to disk ... ok
+
+Success. You can now start the database server using:
+
+    /home/agent/.local/lib/python3.12/site-packages/pgserver/pginstall/bin/pg_ctl -D /tmp/neo-verify-0oalr2q3/pg -l logfile start
+
+waiting for server to start.... done
+server started
+PASS: Connected to neodouban
+PostgreSQL 16.2 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 10.2.1 20210130 (Red Hat 10.2.1-11), 64-bit
+PASS: initialized 11 core tables, indexes and views in neodouban
+{'movies': 10, 'tags': 13, 'movie_tags': 29, 'ratings': 0, 'reviews': 0}
+{'movies': 10, 'tags': 13, 'movie_tags': 29, 'ratings': 0, 'reviews': 0}
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/scratch/77a4e5e64719/NeoDouban
+collecting ... collected 50 items
+
+tests/test_system.py::test_auth_lifecycle PASSED                         [  2%]
+tests/test_system.py::test_duplicate_user PASSED                         [  4%]
+tests/test_system.py::test_wrong_password PASSED                         [  6%]
+tests/test_system.py::test_password_hash PASSED                          [  8%]
+tests/test_system.py::test_csrf PASSED                                   [ 10%]
+tests/test_system.py::test_guest PASSED                                  [ 12%]
+tests/test_system.py::test_health PASSED                                 [ 14%]
+tests/test_system.py::test_search PASSED                                 [ 16%]
+tests/test_system.py::test_filter PASSED                                 [ 18%]
+tests/test_system.py::test_search_literal PASSED                         [ 20%]
+tests/test_system.py::test_search_injection PASSED                       [ 22%]
+tests/test_system.py::test_detail PASSED                                 [ 24%]
+tests/test_system.py::test_missing PASSED                                [ 26%]
+tests/test_system.py::test_rating_lifecycle PASSED                       [ 28%]
+tests/test_system.py::test_invalid_stars[0] PASSED                       [ 30%]
+tests/test_system.py::test_invalid_stars[6] PASSED                       [ 32%]
+tests/test_system.py::test_invalid_stars[1.2] PASSED                     [ 34%]
+tests/test_system.py::test_invalid_stars[True] PASSED                    [ 36%]
+tests/test_system.py::test_invalid_stars[5] PASSED                       [ 38%]
+tests/test_system.py::test_rating_constraints PASSED                     [ 40%]
+tests/test_system.py::test_stats PASSED                                  [ 42%]
+tests/test_system.py::test_ranking PASSED                                [ 44%]
+tests/test_system.py::test_review_lifecycle PASSED                       [ 46%]
+tests/test_system.py::test_review_owned PASSED                           [ 48%]
+tests/test_system.py::test_status PASSED                                 [ 50%]
+tests/test_system.py::test_bad_status PASSED                             [ 52%]
+tests/test_system.py::test_collection PASSED                             [ 54%]
+tests/test_system.py::test_collection_permission PASSED                  [ 56%]
+tests/test_system.py::test_collection_dedup PASSED                       [ 58%]
+tests/test_system.py::test_like PASSED                                   [ 60%]
+tests/test_system.py::test_follow PASSED                                 [ 62%]
+tests/test_system.py::test_feed PASSED                                   [ 64%]
+tests/test_system.py::test_transaction_rollback PASSED                   [ 66%]
+tests/test_system.py::test_fk PASSED                                     [ 68%]
+tests/test_system.py::test_cascade PASSED                                [ 70%]
+tests/test_system.py::test_concurrent_like PASSED                        [ 72%]
+tests/test_system.py::test_import_idempotent PASSED                      [ 74%]
+tests/test_system.py::test_clean_partial PASSED                          [ 76%]
+tests/test_system.py::test_import_sample_review PASSED                   [ 78%]
+tests/test_system.py::test_ui PASSED                                     [ 80%]
+tests/test_system.py::test_short_password PASSED                         [ 82%]
+tests/test_system.py::test_reserved_name PASSED                          [ 84%]
+tests/test_system.py::test_blank_review PASSED                           [ 86%]
+tests/test_system.py::test_review_uniqueness PASSED                      [ 88%]
+tests/test_system.py::test_status_constraint PASSED                      [ 90%]
+tests/test_system.py::test_tag_uniqueness PASSED                         [ 92%]
+tests/test_system.py::test_imported_no_login PASSED                      [ 94%]
+tests/test_system.py::test_rating_identity PASSED                        [ 96%]
+tests/test_system.py::test_collection_constraint PASSED                  [ 98%]
+tests/test_system.py::test_feed_unfollow PASSED                          [100%]
+
+============================== 50 passed in 9.69s ==============================
+Synthetic rows=200000; movie_id=1234; before index:
+Aggregate  (cost=3774.20..3774.21 rows=1 width=40) (actual time=9.056..9.057 rows=1 loops=1)
+  Buffers: shared hit=1274
+  ->  Seq Scan on synthetic_ratings  (cost=0.00..3774.00 rows=40 width=2) (actual time=0.059..8.962 rows=40 loops=1)
+        Filter: (movie_id = 1234)
+        Rows Removed by Filter: 199960
+        Buffers: shared hit=1274
+Planning:
+  Buffers: shared hit=31
+Planning Time: 0.253 ms
+Execution Time: 9.077 ms
+
+After B-tree index:
+Aggregate  (cost=144.04..144.05 rows=1 width=40) (actual time=0.082..0.083 rows=1 loops=1)
+  Buffers: shared hit=43 read=2
+  ->  Bitmap Heap Scan on synthetic_ratings  (cost=4.60..143.84 rows=40 width=2) (actual time=0.035..0.071 rows=40 loops=1)
+        Recheck Cond: (movie_id = 1234)
+        Heap Blocks: exact=40
+        Buffers: shared hit=43 read=2
+        ->  Bitmap Index Scan on synthetic_movie_idx  (cost=0.00..4.59 rows=40 width=0) (actual time=0.029..0.029 rows=40 loops=1)
+              Index Cond: (movie_id = 1234)
+              Buffers: shared hit=3 read=2
+Planning:
+  Buffers: shared hit=9 read=1
+Planning Time: 0.112 ms
+Execution Time: 0.103 ms
+waiting for server to shut down.... done
+server stopped

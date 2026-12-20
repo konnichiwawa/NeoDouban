@@ -1,0 +1,678 @@
+[
+  {
+    "source_subject_id": "1292052",
+    "title": "肖申克的救赎",
+    "release_year": 1994,
+    "director": "弗兰克·德拉邦特 Frank Darabont",
+    "tags": [
+      "剧情",
+      "犯罪"
+    ],
+    "synopsis": "银行职员安迪被判入狱，在肖申克监狱结识瑞德。他在漫长的囚禁岁月里运用自己的专业知识、帮助狱友，并始终坚持对自由的追求。",
+    "source_rating": 9.7,
+    "source_url": "https://movie.douban.com/subject/1292052/",
+    "source_fetched_at": "2026-12-18T03:05:56.769031+00:00",
+    "reviews": [
+      {
+        "excerpt": "【历史短评摘意】对影片十分喜爱，认为这是人生中值得一看的作品。",
+        "stars": 5,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment20.json",
+          "archive_line": 8,
+          "source_comment_id": 980059,
+          "comment_date": "2006-01-02",
+          "source_comment_listing": "https://movie.douban.com/subject/1292052/comments",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "99ba3cf44b7b6f18817b18d5809b7c84eed087797660247ee6b93151ba5cdf2b"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】影片使人反思监狱之外的生活是否真的拥有自由。",
+        "stars": 4,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment20.json",
+          "archive_line": 970,
+          "source_comment_id": 301170212,
+          "comment_date": "2010-10-06",
+          "source_comment_listing": "https://movie.douban.com/subject/1292052/comments?start=20&limit=20&sort=new_score&status=P",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "7b99f6ab7328a61f11bede74787cbb3586f1ab0082968e39fd17e3b94a434cfe"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】认为作品得到的赞誉超过了它实际应有的水平。",
+        "stars": 3,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment20.json",
+          "archive_line": 20,
+          "source_comment_id": 44029801,
+          "comment_date": "2008-06-08",
+          "source_comment_listing": "https://movie.douban.com/subject/1292052/comments",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "9d9c89003de9a05824f19c6751759449795f6146701bdf3cac39306021f2712f"
+        }
+      }
+    ],
+    "missing": [],
+    "source_listing_url": "https://movie.douban.com/top250",
+    "synopsis_provenance": {
+      "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_item.json",
+      "archive_line": 244,
+      "archive_movie_id": "电影-1292052",
+      "mode": "原创剧情概述（根据历史条目改写）"
+    },
+    "data_origin": "Top250列表现场采集；简介及短评由公开历史档案补充（摘意）"
+  },
+  {
+    "source_subject_id": "1291546",
+    "title": "霸王别姬",
+    "release_year": 1993,
+    "director": "陈凯歌 Kaige Chen",
+    "tags": [
+      "剧情",
+      "同性",
+      "爱情"
+    ],
+    "synopsis": "京剧演员程蝶衣和段小楼自幼共同学戏，以《霸王别姬》闻名。随着段小楼与菊仙结婚，三人的情感纠葛在社会变迁中不断加深，舞台与现实彼此交织。",
+    "source_rating": 9.6,
+    "source_url": "https://movie.douban.com/subject/1291546/",
+    "source_fetched_at": "2026-12-18T03:05:56.769308+00:00",
+    "reviews": [
+      {
+        "excerpt": "【历史短评摘意】认为时代历史背景是影片感动观众的关键，也体现了导演的家国情怀。",
+        "stars": 5,
+        "provenance": {
+          "archive_url": "https://github.com/bbublm/Douban-Movie-Review-Dataset/blob/master/data_all/霸王别姬.csv",
+          "csv_row": 3,
+          "comment_date": "2005-10-03",
+          "source_comment_id": null,
+          "match_basis": "档案文件名与豆瓣电影名称一致；作品身份由独立条目 ID 核对；CSV 没有原评论 ID",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "a2a419f275334ecf23ccd2d8445e69a953894af554ebae4e154da4c91fce8aa2"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】认为张国荣的表演尤其出彩，相比之下另一位主演的表现不够突出。",
+        "stars": 4,
+        "provenance": {
+          "archive_url": "https://github.com/bbublm/Douban-Movie-Review-Dataset/blob/master/data_all/霸王别姬.csv",
+          "csv_row": 22,
+          "comment_date": "2008-01-10",
+          "source_comment_id": null,
+          "match_basis": "档案文件名与豆瓣电影名称一致；作品身份由独立条目 ID 核对；CSV 没有原评论 ID",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "b1429e01d4d726d51ced39ac3908dac147777611b68e48eeb734d8369c827eb6"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】关注两位主角对戏曲和时代的不同态度，以及最后一场戏的悲剧意义。",
+        "stars": 3,
+        "provenance": {
+          "archive_url": "https://github.com/bbublm/Douban-Movie-Review-Dataset/blob/master/data_all/霸王别姬.csv",
+          "csv_row": 23,
+          "comment_date": "2008-02-01",
+          "source_comment_id": null,
+          "match_basis": "档案文件名与豆瓣电影名称一致；作品身份由独立条目 ID 核对；CSV 没有原评论 ID",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "6de1176c3ca0dbea92173e04c7d834aae49942f7261aee34292a34da398b5737"
+        }
+      }
+    ],
+    "missing": [],
+    "source_listing_url": "https://movie.douban.com/top250",
+    "synopsis_provenance": {
+      "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_item.json",
+      "archive_line": 99,
+      "archive_movie_id": "电影-1291546",
+      "mode": "原创剧情概述（根据历史条目改写）"
+    },
+    "data_origin": "Top250列表现场采集；简介及短评由公开历史档案补充（摘意）"
+  },
+  {
+    "source_subject_id": "1292722",
+    "title": "泰坦尼克号",
+    "release_year": 1997,
+    "director": "詹姆斯·卡梅隆 James Cameron",
+    "tags": [
+      "剧情",
+      "灾难",
+      "爱情"
+    ],
+    "synopsis": "1912年，青年画家杰克与富家女子罗丝在泰坦尼克号的航程中相识相爱。横亘在两人之间的阶层差异以及船难迫使他们面对艰难抉择。",
+    "source_rating": 9.5,
+    "source_url": "https://movie.douban.com/subject/1292722/",
+    "source_fetched_at": "2026-12-18T03:05:56.769528+00:00",
+    "reviews": [
+      {
+        "excerpt": "【历史短评摘意】灾难中的老夫妻、乐队和其他乘客展现了令人感动的坚持。",
+        "stars": 5,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 221,
+          "source_comment_id": 7195771,
+          "comment_date": "2006-11-16",
+          "source_comment_listing": "https://movie.douban.com/subject/1292722/comments",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "b33e8cf74d74ae8048066a6b0cf650e5e9cdadaa42b69b360a4fd2ef21e62b66"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】多年过去仍然记得第一次观看时受到的感动。",
+        "stars": 5,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 229,
+          "source_comment_id": 42807521,
+          "comment_date": "2008-05-31",
+          "source_comment_listing": "https://movie.douban.com/subject/1292722/comments",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "be8f9e9cf6a3480a793e732c6896544904a0d19479e78edd0d46c55bf504df60"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】认为影片的特效至今仍很出色，两位主角的感情也很动人。",
+        "stars": 4,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 703,
+          "source_comment_id": 1104159826,
+          "comment_date": "2016-10-31",
+          "source_comment_listing": "https://movie.douban.com/subject/1292722/comments?start=40&limit=20&sort=new_score&status=P",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "8940d2c3177a1e94d076d9778b0a9f30f032f9f9a2f816dd45fef6f967d48c9e"
+        }
+      }
+    ],
+    "missing": [],
+    "source_listing_url": "https://movie.douban.com/top250",
+    "synopsis_provenance": {
+      "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_item.json",
+      "archive_line": 105,
+      "archive_movie_id": "电影-1292722",
+      "mode": "原创剧情概述（根据历史条目改写）"
+    },
+    "data_origin": "Top250列表现场采集；简介及短评由公开历史档案补充（摘意）"
+  },
+  {
+    "source_subject_id": "1292720",
+    "title": "阿甘正传",
+    "release_year": 1994,
+    "director": "罗伯特·泽米吉斯 Robert Zemeckis",
+    "tags": [
+      "剧情",
+      "爱情"
+    ],
+    "synopsis": "阿甘在美国南方长大，凭借善良、执着与跑步天赋，先后经历求学、战争和创业等人生阶段。在时代变化中，他始终牵挂童年好友珍妮。",
+    "source_rating": 9.5,
+    "source_url": "https://movie.douban.com/subject/1292720/",
+    "source_fetched_at": "2026-12-18T03:05:56.769715+00:00",
+    "reviews": [
+      {
+        "excerpt": "【历史短评摘意】羡慕珍妮一直有人愿意等她归来，无论她经历怎样的人生。",
+        "stars": 5,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 181,
+          "source_comment_id": 53981583,
+          "comment_date": "2008-08-12",
+          "source_comment_listing": "https://movie.douban.com/subject/1292720/comments",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "d2c7da6fc701747bf4daa4c462668ed58b5a7cb7465e5d91d18d43ea35dfd46d"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】把这部片视作励志经典，适合在人生迷茫时重新观看。",
+        "stars": 4,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 746,
+          "source_comment_id": 1166349909,
+          "comment_date": "2017-03-18",
+          "source_comment_listing": "https://movie.douban.com/subject/1292720/comments?start=43&limit=20&sort=new_score&status=P",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "2274a2efab13a24ee42ef635c49bd3c15ee022744e1d67efb54208228f2e5825"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】不认为影片特别励志，但认同阿甘的坚持和善良。",
+        "stars": 3,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 184,
+          "source_comment_id": 3202753,
+          "comment_date": "2009-03-21",
+          "source_comment_listing": "https://movie.douban.com/subject/1292720/comments",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "8c17998fa641a76d05f0cc6afd040f45ae6b6b55c08b5fe62e39d53bfe4f835f"
+        }
+      }
+    ],
+    "missing": [],
+    "source_listing_url": "https://movie.douban.com/top250",
+    "synopsis_provenance": {
+      "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_item.json",
+      "archive_line": 104,
+      "archive_movie_id": "电影-1292720",
+      "mode": "原创剧情概述（根据历史条目改写）"
+    },
+    "data_origin": "Top250列表现场采集；简介及短评由公开历史档案补充（摘意）"
+  },
+  {
+    "source_subject_id": "1291561",
+    "title": "千与千寻",
+    "release_year": 2001,
+    "director": "宫崎骏 Hayao Miyazaki",
+    "tags": [
+      "剧情",
+      "动画",
+      "奇幻"
+    ],
+    "synopsis": "千寻随父母误入神灵世界，父母因吃下异界的食物而遭遇魔法。为救他们，她进入汤屋工作，在白龙等伙伴的帮助下逐渐学会独立和勇敢。",
+    "source_rating": 9.4,
+    "source_url": "https://movie.douban.com/subject/1291561/",
+    "source_fetched_at": "2026-12-18T03:05:56.769889+00:00",
+    "reviews": [
+      {
+        "excerpt": "【历史短评摘意】赞叹手绘动画制作所投入的心血，珍惜影片的每一个画面。",
+        "stars": 5,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 243,
+          "source_comment_id": 33217331,
+          "comment_date": "2008-03-07",
+          "source_comment_listing": "https://movie.douban.com/subject/1291561/comments",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "26fb38be58e3efc9393df7284ce67e6666f4b76604a821b9d852b71a406d3415"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】多年后重看影片，对结局有了更深的感触。",
+        "stars": 5,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 246,
+          "source_comment_id": 9512114,
+          "comment_date": "2007-01-22",
+          "source_comment_listing": "https://movie.douban.com/subject/1291561/comments",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "f8d2052244ab65a96423a2b37b7fb6f51cc0ec17508e3675a70cf5383d28b34c"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】喜爱宫崎骏的动画，尤其对无脸男这一角色印象深刻。",
+        "stars": 4,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 685,
+          "source_comment_id": 1140529896,
+          "comment_date": "2017-01-22",
+          "source_comment_listing": "https://movie.douban.com/subject/1291561/comments?start=41&limit=20&sort=new_score&status=P",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "473df24b85d720b63f696d8922933abd3cf9b6277a29c2de00ddedb359b9005c"
+        }
+      }
+    ],
+    "missing": [],
+    "source_listing_url": "https://movie.douban.com/top250",
+    "synopsis_provenance": {
+      "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_item.json",
+      "archive_line": 107,
+      "archive_movie_id": "电影-1291561",
+      "mode": "原创剧情概述（根据历史条目改写）"
+    },
+    "data_origin": "Top250列表现场采集；简介及短评由公开历史档案补充（摘意）"
+  },
+  {
+    "source_subject_id": "1889243",
+    "title": "星际穿越",
+    "release_year": 2014,
+    "director": "克里斯托弗·诺兰 Christopher Nolan",
+    "tags": [
+      "冒险",
+      "剧情",
+      "科幻"
+    ],
+    "synopsis": "当地球生态恶化，前宇航员库珀参与寻找新宜居星球的计划，穿越虫洞探索遥远星系。旅程中的时间差异以及对亲人的牵挂，使人类存续的任务与家庭关系紧密相连。",
+    "source_rating": 9.4,
+    "source_url": "https://movie.douban.com/subject/1889243/",
+    "source_fetched_at": "2026-12-18T03:05:56.770099+00:00",
+    "reviews": [
+      {
+        "excerpt": "【历史短评摘意】时间不能回头的设定令人感慨，尤其是人物之间不同的时间流逝速度。",
+        "stars": 5,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 362,
+          "source_comment_id": 860606104,
+          "comment_date": "2014-11-06",
+          "source_comment_listing": "https://movie.douban.com/subject/1889243/comments",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "0ab665d9a3c18b157b72f3c3d50dc3854df15e502792c6d8aed98a14f4773ca6"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】认可时间主题的分量，但对影片赋予爱的解释有所保留。",
+        "stars": 4,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 961,
+          "source_comment_id": 862210542,
+          "comment_date": "2014-11-12",
+          "source_comment_listing": "https://movie.douban.com/subject/1889243/comments?start=21&limit=20&sort=new_score&status=P",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "d06b3307d559fa2efe1041fd5ddcd9620c9bac0159b237005dad300658707b1f"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】认为部分角色相关的段落和剪辑处理不够自然，重看后降低了评分。",
+        "stars": 3,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 378,
+          "source_comment_id": 858794516,
+          "comment_date": "2014-10-31",
+          "source_comment_listing": "https://movie.douban.com/subject/1889243/comments",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "a1ebf21e2ceccd9cf5e2ea246a2ac33a14f6b274fcf4ce1c091a3b78076065f6"
+        }
+      }
+    ],
+    "missing": [],
+    "source_listing_url": "https://movie.douban.com/top250",
+    "synopsis_provenance": {
+      "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_item.json",
+      "archive_line": 112,
+      "archive_movie_id": "电影-1889243",
+      "mode": "原创剧情概述（根据历史条目改写）"
+    },
+    "data_origin": "Top250列表现场采集；简介及短评由公开历史档案补充（摘意）"
+  },
+  {
+    "source_subject_id": "1292063",
+    "title": "美丽人生",
+    "release_year": 1997,
+    "director": "罗伯托·贝尼尼 Roberto Benigni",
+    "tags": [
+      "剧情",
+      "喜剧",
+      "战争",
+      "爱情"
+    ],
+    "synopsis": "二战期间，犹太父亲圭多与年幼儿子被关进集中营。为了保护孩子的心灵，他把残酷处境解释成一场游戏，以乐观和爱撑起父子间的希望。",
+    "source_rating": 9.5,
+    "source_url": "https://movie.douban.com/subject/1292063/",
+    "source_fetched_at": "2026-12-18T03:05:56.770284+00:00",
+    "reviews": [
+      {
+        "excerpt": "【历史短评摘意】开篇的幽默与结局的悲伤形成鲜明对比，影片中的父爱令人动容。",
+        "stars": 5,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 144,
+          "source_comment_id": 29897400,
+          "comment_date": "2008-01-27",
+          "source_comment_listing": "https://movie.douban.com/subject/1292063/comments",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "0004afc299ea87ed1a8f54bfee063fc097ad0760d33e379ef06f4ae59b982473"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】被父亲通过善意的谎言保护孩子的做法打动。",
+        "stars": 5,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 143,
+          "source_comment_id": 28431864,
+          "comment_date": "2008-01-10",
+          "source_comment_listing": "https://movie.douban.com/subject/1292063/comments",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "a316269007d9834491e7228bf63822a4b63c003748cf3cf3e49bb240050e45e4"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】质疑作品以较轻松浪漫的方式呈现残酷历史的处理方式。",
+        "stars": 3,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 157,
+          "source_comment_id": 103677714,
+          "comment_date": "2009-03-13",
+          "source_comment_listing": "https://movie.douban.com/subject/1292063/comments",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "4cb851326fbc71bafe162011750c9fa2a785a3a7f36e4f07ad8b3b7eb605eba6"
+        }
+      }
+    ],
+    "missing": [],
+    "source_listing_url": "https://movie.douban.com/top250",
+    "synopsis_provenance": {
+      "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_item.json",
+      "archive_line": 103,
+      "archive_movie_id": "电影-1292063",
+      "mode": "原创剧情概述（根据历史条目改写）"
+    },
+    "data_origin": "Top250列表现场采集；简介及短评由公开历史档案补充（摘意）"
+  },
+  {
+    "source_subject_id": "1295644",
+    "title": "这个杀手不太冷",
+    "release_year": 1994,
+    "director": "吕克·贝松 Luc Besson",
+    "tags": [
+      "剧情",
+      "动作",
+      "犯罪"
+    ],
+    "synopsis": "孤独的职业杀手里昂收留了遭遇家庭变故的邻居女孩马蒂尔达。彼此依赖的两人逐渐开始关心对方，却不得不面对追杀与复仇带来的危险。",
+    "source_rating": 9.4,
+    "source_url": "https://movie.douban.com/subject/1295644/",
+    "source_fetched_at": "2026-12-18T03:05:56.770459+00:00",
+    "reviews": [
+      {
+        "excerpt": "【历史短评摘意】认为反派演员的表现贡献了影片很大一部分吸引力。",
+        "stars": 5,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 162,
+          "source_comment_id": 18736491,
+          "comment_date": "2007-08-16",
+          "source_comment_listing": "https://movie.douban.com/subject/1295644/comments",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "605788d3b90004fead87b26b56238dcefd621be808bcc14a3b8ae77f829f05fc"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】承认影片的经典地位和剧情处理，但自己没有被感动到落泪。",
+        "stars": 4,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 769,
+          "source_comment_id": 1129363532,
+          "comment_date": "2016-12-31",
+          "source_comment_listing": "https://movie.douban.com/subject/1295644/comments?start=41&limit=20&sort=new_score&status=P",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "964590e3c6ebcca647f91cf6fd1393bdba0156ba9100994d70a87ed0791604b2"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】赞赏男主与女孩之间的性格反差，不过认为结局令人难过。",
+        "stars": 3,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 1482,
+          "source_comment_id": 1115438809,
+          "comment_date": "2016-12-01",
+          "source_comment_listing": "https://movie.douban.com/subject/1295644/comments?start=63&limit=20&sort=new_score&status=P",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "6bde2011959ef1fa5996058a45959ae35c67339b24a0cca686322d1de2ba85f7"
+        }
+      }
+    ],
+    "missing": [],
+    "source_listing_url": "https://movie.douban.com/top250",
+    "synopsis_provenance": {
+      "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_item.json",
+      "archive_line": 102,
+      "archive_movie_id": "电影-1295644",
+      "mode": "原创剧情概述（根据历史条目改写）"
+    },
+    "data_origin": "Top250列表现场采集；简介及短评由公开历史档案补充（摘意）"
+  },
+  {
+    "source_subject_id": "3541415",
+    "title": "盗梦空间",
+    "release_year": 2010,
+    "director": "克里斯托弗·诺兰 Christopher Nolan",
+    "tags": [
+      "冒险",
+      "剧情",
+      "悬疑",
+      "科幻"
+    ],
+    "synopsis": "能够潜入梦境获取秘密的柯布接到一项植入想法的特殊任务。他组织团队进入多层梦境，同时必须应对自己过往记忆造成的干扰。",
+    "source_rating": 9.4,
+    "source_url": "https://movie.douban.com/subject/3541415/",
+    "source_fetched_at": "2026-12-18T03:05:56.770641+00:00",
+    "reviews": [
+      {
+        "excerpt": "【历史短评摘意】认为诺兰对电影的叙事结构做出了富有创新性的探索。",
+        "stars": 5,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 202,
+          "source_comment_id": 277134304,
+          "comment_date": "2010-07-31",
+          "source_comment_listing": "https://movie.douban.com/subject/3541415/comments",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "44551a53e7c45182f4500d89aa70b6a678f684fc9c41d806e5d2e80bdc18ebec"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】即使意识到部分设计有意制造复杂感，依旧十分喜欢影片。",
+        "stars": 5,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 204,
+          "source_comment_id": 264277359,
+          "comment_date": "2010-07-15",
+          "source_comment_listing": "https://movie.douban.com/subject/3541415/comments",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "a288c83800b430731f12ac21bcf902f4e37f92dcfac2a2e0f293f698d467ce45"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】认为构思并非全新，但欣赏慢镜头、奇特建筑和视觉效果。",
+        "stars": 4,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment250.json",
+          "archive_line": 219,
+          "source_comment_id": 269937971,
+          "comment_date": "2010-07-12",
+          "source_comment_listing": "https://movie.douban.com/subject/3541415/comments",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "bbf9a25f8087eb40dd2e61fda59d1c1190838706a4cbe384592e020093156eb4"
+        }
+      }
+    ],
+    "missing": [],
+    "source_listing_url": "https://movie.douban.com/top250",
+    "synopsis_provenance": {
+      "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_item.json",
+      "archive_line": 106,
+      "archive_movie_id": "电影-3541415",
+      "mode": "原创剧情概述（根据历史条目改写）"
+    },
+    "data_origin": "Top250列表现场采集；简介及短评由公开历史档案补充（摘意）"
+  },
+  {
+    "source_subject_id": "1292064",
+    "title": "楚门的世界",
+    "release_year": 1998,
+    "director": "彼得·威尔 Peter Weir",
+    "tags": [
+      "剧情",
+      "科幻"
+    ],
+    "synopsis": "楚门生活在看似平静的小镇，奇怪的巧合让他开始怀疑日常生活。为了寻找真相与自由，他努力突破周围环境设下的限制。",
+    "source_rating": 9.4,
+    "source_url": "https://movie.douban.com/subject/1292064/",
+    "source_fetched_at": "2026-12-18T03:05:56.770814+00:00",
+    "reviews": [
+      {
+        "excerpt": "【历史短评摘意】主角用照片拼出恋人的样子这一情节令人感动，思念成为虚假环境中的真实情感。",
+        "stars": 5,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment20.json",
+          "archive_line": 322,
+          "source_comment_id": 233029267,
+          "comment_date": "2010-03-25",
+          "source_comment_listing": "https://movie.douban.com/subject/1292064/comments",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "d5d6534ce1630720e12838f4c9d08ee76dbc5c6b8e0d82deac396337b3156d39"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】认为影片传达了人对自由的追求不应止于安稳生活。",
+        "stars": 4,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment20.json",
+          "archive_line": 325,
+          "source_comment_id": 2548580,
+          "comment_date": "2006-04-21",
+          "source_comment_listing": "https://movie.douban.com/subject/1292064/comments",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "5791e98ce17a0535750d34d4c23bdb9edb7b68b9f66ca285b39b512f6b864533"
+        }
+      },
+      {
+        "excerpt": "【历史短评摘意】对故事剧情十分肯定，觉得编剧的构思尤其精彩。",
+        "stars": 3,
+        "provenance": {
+          "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_comment20.json",
+          "archive_line": 652,
+          "source_comment_id": 1162744040,
+          "comment_date": "2017-03-10",
+          "source_comment_listing": "https://movie.douban.com/subject/1292064/comments?start=40&limit=20&sort=new_score&status=P",
+          "match_basis": "movie_id/URL subject ID 匹配",
+          "mode": "语义改写，非逐字原文；星级为档案原值",
+          "original_content_sha256": "7b0608a44c97ec3a34d30aa4a057d541c3a9f4081736612e1488ef83e9293d8f"
+        }
+      }
+    ],
+    "missing": [],
+    "source_listing_url": "https://movie.douban.com/top250",
+    "synopsis_provenance": {
+      "archive_url": "https://github.com/iphysresearch/TOP250movie_douban/blob/master/douban_movie/data/movie_item.json",
+      "archive_line": 35,
+      "archive_movie_id": "电影-1292064",
+      "mode": "原创剧情概述（根据历史条目改写）"
+    },
+    "data_origin": "Top250列表现场采集；简介及短评由公开历史档案补充（摘意）"
+  }
+]

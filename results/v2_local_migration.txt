@@ -1,0 +1,4 @@
+PASS: 11 original tables unchanged; 3 evidence tables added; 5 ordinary views in total.
+Core row counts: {'users': 31, 'movies': 10, 'tags': 13, 'movie_tags': 29, 'ratings': 31, 'reviews': 30, 'watch_status': 0, 'collections': 0, 'collection_items': 0, 'review_likes': 0, 'follows': 0}
+PASS: batch 1 verified 10 movie evidence rows and 30 review evidence rows.
+GIN / pg_trgm: enabled

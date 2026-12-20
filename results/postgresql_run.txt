@@ -1,0 +1,5 @@
+PASS: Connected to neodouban
+PostgreSQL 16.2 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 10.2.1 20210130 (Red Hat 10.2.1-11), 64-bit
+PASS: initialized 11 core tables, indexes and views in neodouban
+{'movies': 10, 'tags': 13, 'movie_tags': 29, 'ratings': 0, 'reviews': 0}
+{'movies': 10, 'tags': 13, 'movie_tags': 29, 'ratings': 0, 'reviews': 0}

@@ -1,0 +1,46 @@
+/home/agent/.local/lib/python3.12/site-packages/platformdirs/api.py:443: RuntimeDirWarning: XDG_RUNTIME_DIR /home/agent/.local/run has mode 0755, not 0700, falling back to /tmp/runtime-1000
+  return Path(self.user_runtime_dir)
+The files belonging to this database system will be owned by user "agent".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "C".
+The default text search configuration will be set to "english".
+
+Data page checksums are disabled.
+
+fixing permissions on existing directory /tmp/neo-supplement-pg-uutsfrec/pg ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... posix
+selecting default max_connections ... 100
+selecting default shared_buffers ... 128MB
+selecting default time zone ... America/Los_Angeles
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+syncing data to disk ... ok
+
+Success. You can now start the database server using:
+
+    /home/agent/.local/lib/python3.12/site-packages/pgserver/pginstall/bin/pg_ctl -D /tmp/neo-supplement-pg-uutsfrec/pg -l logfile start
+
+waiting for server to start.... done
+server started
+PASS: Connected to neodouban
+PostgreSQL 16.2 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 10.2.1 20210130 (Red Hat 10.2.1-11), 64-bit
+PASS: initialized 11 core tables, indexes and views in neodouban
+{'movies': 10, 'tags': 13, 'movie_tags': 29, 'ratings': 0, 'reviews': 0}
+Supplement pass 1
+PASS: 10 movies supplemented; 30 archive review summaries and 30 authentic historical star values verified.
+Database totals: {'movies': 10, 'tags': 13, 'movie_tags': 29, 'ratings': 31, 'reviews': 31}
+PASS: existing local accounts and interactions were not reset or deleted.
+Data saved: /tmp/nd_verify_supplement/data/processed/movies.json
+Supplement pass 2
+PASS: 10 movies supplemented; 30 archive review summaries and 30 authentic historical star values verified.
+Database totals: {'movies': 10, 'tags': 13, 'movie_tags': 29, 'ratings': 31, 'reviews': 31}
+PASS: existing local accounts and interactions were not reset or deleted.
+Data saved: /tmp/nd_verify_supplement/data/processed/movies.json
+PASS: repeat import unchanged; 10 synopses; 30 archive reviews/ratings; test local user/review/rating preserved.
+..................................................                       [100%]
+50 passed in 9.64s
+waiting for server to shut down.... done
+server stopped

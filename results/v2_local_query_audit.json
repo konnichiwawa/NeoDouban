@@ -1,0 +1,307 @@
+{
+  "database_objects": [
+    {
+      "tables": 14,
+      "views": 5,
+      "title_gin": 1
+    }
+  ],
+  "registered_batches": [
+    {
+      "id": 1,
+      "dataset_name": "douban_archive_supplement.json",
+      "dataset_sha256": "846c6f4cb0294aa48ca7763278442137896cc5b8b003018c3cc1a7946ec14fc8",
+      "movie_count": 10,
+      "review_count": 30
+    }
+  ],
+  "origin_comparison": [
+    {
+      "title": "肖申克的救赎",
+      "source_rating": "9.7",
+      "average_rating": "4.00",
+      "rating_count": 3,
+      "imported_count": 3,
+      "imported_average": "4.00",
+      "local_count": 0,
+      "local_average": null
+    },
+    {
+      "title": "霸王别姬",
+      "source_rating": "9.6",
+      "average_rating": "4.00",
+      "rating_count": 3,
+      "imported_count": 3,
+      "imported_average": "4.00",
+      "local_count": 0,
+      "local_average": null
+    },
+    {
+      "title": "泰坦尼克号",
+      "source_rating": "9.5",
+      "average_rating": "4.67",
+      "rating_count": 3,
+      "imported_count": 3,
+      "imported_average": "4.67",
+      "local_count": 0,
+      "local_average": null
+    },
+    {
+      "title": "阿甘正传",
+      "source_rating": "9.5",
+      "average_rating": "4.00",
+      "rating_count": 3,
+      "imported_count": 3,
+      "imported_average": "4.00",
+      "local_count": 0,
+      "local_average": null
+    },
+    {
+      "title": "千与千寻",
+      "source_rating": "9.4",
+      "average_rating": "4.67",
+      "rating_count": 3,
+      "imported_count": 3,
+      "imported_average": "4.67",
+      "local_count": 0,
+      "local_average": null
+    },
+    {
+      "title": "星际穿越",
+      "source_rating": "9.4",
+      "average_rating": "4.25",
+      "rating_count": 4,
+      "imported_count": 3,
+      "imported_average": "4.00",
+      "local_count": 1,
+      "local_average": "5.00"
+    },
+    {
+      "title": "美丽人生",
+      "source_rating": "9.5",
+      "average_rating": "4.33",
+      "rating_count": 3,
+      "imported_count": 3,
+      "imported_average": "4.33",
+      "local_count": 0,
+      "local_average": null
+    },
+    {
+      "title": "这个杀手不太冷",
+      "source_rating": "9.4",
+      "average_rating": "4.00",
+      "rating_count": 3,
+      "imported_count": 3,
+      "imported_average": "4.00",
+      "local_count": 0,
+      "local_average": null
+    },
+    {
+      "title": "盗梦空间",
+      "source_rating": "9.4",
+      "average_rating": "4.67",
+      "rating_count": 3,
+      "imported_count": 3,
+      "imported_average": "4.67",
+      "local_count": 0,
+      "local_average": null
+    },
+    {
+      "title": "楚门的世界",
+      "source_rating": "9.4",
+      "average_rating": "4.00",
+      "rating_count": 3,
+      "imported_count": 3,
+      "imported_average": "4.00",
+      "local_count": 0,
+      "local_average": null
+    }
+  ],
+  "genre_top3": [
+    {
+      "tag_name": "爱情",
+      "title": "泰坦尼克号",
+      "average_rating": "4.67",
+      "rating_count": 3,
+      "genre_rank": 1
+    },
+    {
+      "tag_name": "爱情",
+      "title": "美丽人生",
+      "average_rating": "4.33",
+      "rating_count": 3,
+      "genre_rank": 2
+    },
+    {
+      "tag_name": "爱情",
+      "title": "霸王别姬",
+      "average_rating": "4.00",
+      "rating_count": 3,
+      "genre_rank": 3
+    },
+    {
+      "tag_name": "爱情",
+      "title": "阿甘正传",
+      "average_rating": "4.00",
+      "rating_count": 3,
+      "genre_rank": 3
+    },
+    {
+      "tag_name": "动画",
+      "title": "千与千寻",
+      "average_rating": "4.67",
+      "rating_count": 3,
+      "genre_rank": 1
+    },
+    {
+      "tag_name": "动作",
+      "title": "这个杀手不太冷",
+      "average_rating": "4.00",
+      "rating_count": 3,
+      "genre_rank": 1
+    },
+    {
+      "tag_name": "犯罪",
+      "title": "肖申克的救赎",
+      "average_rating": "4.00",
+      "rating_count": 3,
+      "genre_rank": 1
+    },
+    {
+      "tag_name": "犯罪",
+      "title": "这个杀手不太冷",
+      "average_rating": "4.00",
+      "rating_count": 3,
+      "genre_rank": 1
+    },
+    {
+      "tag_name": "剧情",
+      "title": "泰坦尼克号",
+      "average_rating": "4.67",
+      "rating_count": 3,
+      "genre_rank": 1
+    },
+    {
+      "tag_name": "剧情",
+      "title": "千与千寻",
+      "average_rating": "4.67",
+      "rating_count": 3,
+      "genre_rank": 1
+    },
+    {
+      "tag_name": "剧情",
+      "title": "盗梦空间",
+      "average_rating": "4.67",
+      "rating_count": 3,
+      "genre_rank": 1
+    },
+    {
+      "tag_name": "剧情",
+      "title": "美丽人生",
+      "average_rating": "4.33",
+      "rating_count": 3,
+      "genre_rank": 2
+    },
+    {
+      "tag_name": "剧情",
+      "title": "星际穿越",
+      "average_rating": "4.25",
+      "rating_count": 4,
+      "genre_rank": 3
+    },
+    {
+      "tag_name": "科幻",
+      "title": "盗梦空间",
+      "average_rating": "4.67",
+      "rating_count": 3,
+      "genre_rank": 1
+    },
+    {
+      "tag_name": "科幻",
+      "title": "星际穿越",
+      "average_rating": "4.25",
+      "rating_count": 4,
+      "genre_rank": 2
+    },
+    {
+      "tag_name": "科幻",
+      "title": "楚门的世界",
+      "average_rating": "4.00",
+      "rating_count": 3,
+      "genre_rank": 3
+    },
+    {
+      "tag_name": "冒险",
+      "title": "盗梦空间",
+      "average_rating": "4.67",
+      "rating_count": 3,
+      "genre_rank": 1
+    },
+    {
+      "tag_name": "冒险",
+      "title": "星际穿越",
+      "average_rating": "4.25",
+      "rating_count": 4,
+      "genre_rank": 2
+    },
+    {
+      "tag_name": "奇幻",
+      "title": "千与千寻",
+      "average_rating": "4.67",
+      "rating_count": 3,
+      "genre_rank": 1
+    },
+    {
+      "tag_name": "同性",
+      "title": "霸王别姬",
+      "average_rating": "4.00",
+      "rating_count": 3,
+      "genre_rank": 1
+    },
+    {
+      "tag_name": "喜剧",
+      "title": "美丽人生",
+      "average_rating": "4.33",
+      "rating_count": 3,
+      "genre_rank": 1
+    },
+    {
+      "tag_name": "悬疑",
+      "title": "盗梦空间",
+      "average_rating": "4.67",
+      "rating_count": 3,
+      "genre_rank": 1
+    },
+    {
+      "tag_name": "灾难",
+      "title": "泰坦尼克号",
+      "average_rating": "4.67",
+      "rating_count": 3,
+      "genre_rank": 1
+    },
+    {
+      "tag_name": "战争",
+      "title": "美丽人生",
+      "average_rating": "4.33",
+      "rating_count": 3,
+      "genre_rank": 1
+    }
+  ],
+  "source_match_quality": [
+    {
+      "locator_kind": "csv",
+      "evidence_count": 3,
+      "comment_ids": 0
+    },
+    {
+      "locator_kind": "jsonl",
+      "evidence_count": 27,
+      "comment_ids": 27
+    }
+  ],
+  "rating_invariants": [
+    {
+      "inconsistent_movies": 0
+    }
+  ]
+}

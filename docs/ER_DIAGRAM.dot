@@ -1,0 +1,31 @@
+digraph ER {
+graph [rankdir=LR, bgcolor="white", splines=polyline, nodesep=0.32, ranksep=0.7];
+node [shape=plain,fontname="DejaVu Sans"];
+edge [color="#516b63",fontname="DejaVu Sans",fontsize=9,arrowhead=vee,arrowsize=0.7];
+users [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5" COLOR="#9ab0a4"><TR><TD BGCOLOR="#dce8e0"><B>users</B></TD></TR><TR><TD PORT="id" ALIGN="LEFT">PK id: BIGINT</TD></TR><TR><TD PORT="username" ALIGN="LEFT">UQ username: VARCHAR(64)</TD></TR><TR><TD PORT="password_hash" ALIGN="LEFT">password_hash: TEXT</TD></TR><TR><TD PORT="nickname" ALIGN="LEFT">nickname: VARCHAR(80)</TD></TR><TR><TD PORT="is_imported" ALIGN="LEFT">is_imported: BOOLEAN</TD></TR><TR><TD PORT="created_at" ALIGN="LEFT">created_at: TIMESTAMPTZ</TD></TR></TABLE>>];
+movies [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5" COLOR="#9ab0a4"><TR><TD BGCOLOR="#dce8e0"><B>movies</B></TD></TR><TR><TD PORT="id" ALIGN="LEFT">PK id: BIGINT</TD></TR><TR><TD PORT="title" ALIGN="LEFT">title: TEXT</TD></TR><TR><TD PORT="release_year" ALIGN="LEFT">release_year: SMALLINT</TD></TR><TR><TD PORT="director" ALIGN="LEFT">director: TEXT</TD></TR><TR><TD PORT="synopsis" ALIGN="LEFT">synopsis: TEXT</TD></TR><TR><TD PORT="source_subject_id" ALIGN="LEFT">UQ source_subject_id: TEXT</TD></TR><TR><TD PORT="source_url" ALIGN="LEFT">source_url: TEXT</TD></TR><TR><TD PORT="source_rating" ALIGN="LEFT">source_rating: NUMERIC(3,1)</TD></TR><TR><TD PORT="source_fetched_at" ALIGN="LEFT">source_fetched_at: TIMESTAMPTZ</TD></TR><TR><TD PORT="created_at" ALIGN="LEFT">created_at: TIMESTAMPTZ</TD></TR></TABLE>>];
+tags [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5" COLOR="#9ab0a4"><TR><TD BGCOLOR="#dce8e0"><B>tags</B></TD></TR><TR><TD PORT="id" ALIGN="LEFT">PK id: BIGINT</TD></TR><TR><TD PORT="name" ALIGN="LEFT">UQ name: VARCHAR(80)</TD></TR></TABLE>>];
+movie_tags [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5" COLOR="#9ab0a4"><TR><TD BGCOLOR="#dce8e0"><B>movie_tags</B></TD></TR><TR><TD PORT="movie_id" ALIGN="LEFT">PK FK movie_id: BIGINT</TD></TR><TR><TD PORT="tag_id" ALIGN="LEFT">PK FK tag_id: BIGINT</TD></TR></TABLE>>];
+ratings [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5" COLOR="#9ab0a4"><TR><TD BGCOLOR="#dce8e0"><B>ratings</B></TD></TR><TR><TD PORT="user_id" ALIGN="LEFT">PK FK user_id: BIGINT</TD></TR><TR><TD PORT="movie_id" ALIGN="LEFT">PK FK movie_id: BIGINT</TD></TR><TR><TD PORT="stars" ALIGN="LEFT">stars: SMALLINT</TD></TR><TR><TD PORT="created_at" ALIGN="LEFT">created_at: TIMESTAMPTZ</TD></TR><TR><TD PORT="updated_at" ALIGN="LEFT">updated_at: TIMESTAMPTZ</TD></TR></TABLE>>];
+reviews [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5" COLOR="#9ab0a4"><TR><TD BGCOLOR="#dce8e0"><B>reviews</B></TD></TR><TR><TD PORT="id" ALIGN="LEFT">PK id: BIGINT</TD></TR><TR><TD PORT="user_id" ALIGN="LEFT">FK user_id: BIGINT</TD></TR><TR><TD PORT="movie_id" ALIGN="LEFT">FK movie_id: BIGINT</TD></TR><TR><TD PORT="content" ALIGN="LEFT">content: TEXT</TD></TR><TR><TD PORT="source_url" ALIGN="LEFT">source_url: TEXT</TD></TR><TR><TD PORT="created_at" ALIGN="LEFT">created_at: TIMESTAMPTZ</TD></TR><TR><TD PORT="updated_at" ALIGN="LEFT">updated_at: TIMESTAMPTZ</TD></TR></TABLE>>];
+watch_status [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5" COLOR="#9ab0a4"><TR><TD BGCOLOR="#dce8e0"><B>watch_status</B></TD></TR><TR><TD PORT="user_id" ALIGN="LEFT">PK FK user_id: BIGINT</TD></TR><TR><TD PORT="movie_id" ALIGN="LEFT">PK FK movie_id: BIGINT</TD></TR><TR><TD PORT="status" ALIGN="LEFT">status: VARCHAR(16)</TD></TR><TR><TD PORT="updated_at" ALIGN="LEFT">updated_at: TIMESTAMPTZ</TD></TR></TABLE>>];
+collections [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5" COLOR="#9ab0a4"><TR><TD BGCOLOR="#dce8e0"><B>collections</B></TD></TR><TR><TD PORT="id" ALIGN="LEFT">PK id: BIGINT</TD></TR><TR><TD PORT="user_id" ALIGN="LEFT">FK user_id: BIGINT</TD></TR><TR><TD PORT="title" ALIGN="LEFT">title: VARCHAR(120)</TD></TR><TR><TD PORT="description" ALIGN="LEFT">description: TEXT</TD></TR><TR><TD PORT="created_at" ALIGN="LEFT">created_at: TIMESTAMPTZ</TD></TR></TABLE>>];
+collection_items [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5" COLOR="#9ab0a4"><TR><TD BGCOLOR="#dce8e0"><B>collection_items</B></TD></TR><TR><TD PORT="collection_id" ALIGN="LEFT">PK FK collection_id: BIGINT</TD></TR><TR><TD PORT="movie_id" ALIGN="LEFT">PK FK movie_id: BIGINT</TD></TR><TR><TD PORT="recommendation" ALIGN="LEFT">recommendation: TEXT</TD></TR><TR><TD PORT="added_at" ALIGN="LEFT">added_at: TIMESTAMPTZ</TD></TR></TABLE>>];
+review_likes [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5" COLOR="#9ab0a4"><TR><TD BGCOLOR="#dce8e0"><B>review_likes</B></TD></TR><TR><TD PORT="user_id" ALIGN="LEFT">PK FK user_id: BIGINT</TD></TR><TR><TD PORT="review_id" ALIGN="LEFT">PK FK review_id: BIGINT</TD></TR><TR><TD PORT="created_at" ALIGN="LEFT">created_at: TIMESTAMPTZ</TD></TR></TABLE>>];
+follows [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5" COLOR="#9ab0a4"><TR><TD BGCOLOR="#dce8e0"><B>follows</B></TD></TR><TR><TD PORT="follower_id" ALIGN="LEFT">PK FK follower_id: BIGINT</TD></TR><TR><TD PORT="followed_id" ALIGN="LEFT">PK FK followed_id: BIGINT</TD></TR><TR><TD PORT="created_at" ALIGN="LEFT">created_at: TIMESTAMPTZ</TD></TR></TABLE>>];
+movie_tags:movie_id -> movies:id [label="movie_id"];
+movie_tags:tag_id -> tags:id [label="tag_id"];
+ratings:user_id -> users:id [label="user_id"];
+ratings:movie_id -> movies:id [label="movie_id"];
+reviews:user_id -> users:id [label="user_id"];
+reviews:movie_id -> movies:id [label="movie_id"];
+watch_status:user_id -> users:id [label="user_id"];
+watch_status:movie_id -> movies:id [label="movie_id"];
+collections:user_id -> users:id [label="user_id"];
+collection_items:collection_id -> collections:id [label="collection_id"];
+collection_items:movie_id -> movies:id [label="movie_id"];
+review_likes:user_id -> users:id [label="user_id"];
+review_likes:review_id -> reviews:id [label="review_id"];
+follows:follower_id -> users:id [label="follower_id"];
+follows:followed_id -> users:id [label="followed_id"];
+}

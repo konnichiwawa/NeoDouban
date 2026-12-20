@@ -1,0 +1,181 @@
+[
+  {
+    "source_subject_id": "1292052",
+    "source_url": "https://movie.douban.com/subject/1292052/",
+    "source_listing_url": "https://movie.douban.com/top250",
+    "source_fetched_at": "2026-12-18T03:05:56.769031+00:00",
+    "title": "肖申克的救赎",
+    "release_year": 1994,
+    "director": "弗兰克·德拉邦特 Frank Darabont",
+    "tags": [
+      "犯罪",
+      "剧情"
+    ],
+    "source_rating": 9.7,
+    "synopsis": "",
+    "reviews": [],
+    "data_quality": "listing_only"
+  },
+  {
+    "source_subject_id": "1291546",
+    "source_url": "https://movie.douban.com/subject/1291546/",
+    "source_listing_url": "https://movie.douban.com/top250",
+    "source_fetched_at": "2026-12-18T03:05:56.769308+00:00",
+    "title": "霸王别姬",
+    "release_year": 1993,
+    "director": "陈凯歌 Kaige Chen",
+    "tags": [
+      "剧情",
+      "爱情",
+      "同性"
+    ],
+    "source_rating": 9.6,
+    "synopsis": "",
+    "reviews": [],
+    "data_quality": "listing_only"
+  },
+  {
+    "source_subject_id": "1292722",
+    "source_url": "https://movie.douban.com/subject/1292722/",
+    "source_listing_url": "https://movie.douban.com/top250",
+    "source_fetched_at": "2026-12-18T03:05:56.769528+00:00",
+    "title": "泰坦尼克号",
+    "release_year": 1997,
+    "director": "詹姆斯·卡梅隆 James Cameron",
+    "tags": [
+      "剧情",
+      "爱情",
+      "灾难"
+    ],
+    "source_rating": 9.5,
+    "synopsis": "",
+    "reviews": [],
+    "data_quality": "listing_only"
+  },
+  {
+    "source_subject_id": "1292720",
+    "source_url": "https://movie.douban.com/subject/1292720/",
+    "source_listing_url": "https://movie.douban.com/top250",
+    "source_fetched_at": "2026-12-18T03:05:56.769715+00:00",
+    "title": "阿甘正传",
+    "release_year": 1994,
+    "director": "罗伯特·泽米吉斯 Robert Zemeckis",
+    "tags": [
+      "剧情",
+      "爱情"
+    ],
+    "source_rating": 9.5,
+    "synopsis": "",
+    "reviews": [],
+    "data_quality": "listing_only"
+  },
+  {
+    "source_subject_id": "1291561",
+    "source_url": "https://movie.douban.com/subject/1291561/",
+    "source_listing_url": "https://movie.douban.com/top250",
+    "source_fetched_at": "2026-12-18T03:05:56.769889+00:00",
+    "title": "千与千寻",
+    "release_year": 2001,
+    "director": "宫崎骏 Hayao Miyazaki",
+    "tags": [
+      "剧情",
+      "动画",
+      "奇幻"
+    ],
+    "source_rating": 9.4,
+    "synopsis": "",
+    "reviews": [],
+    "data_quality": "listing_only"
+  },
+  {
+    "source_subject_id": "1889243",
+    "source_url": "https://movie.douban.com/subject/1889243/",
+    "source_listing_url": "https://movie.douban.com/top250",
+    "source_fetched_at": "2026-12-18T03:05:56.770099+00:00",
+    "title": "星际穿越",
+    "release_year": 2014,
+    "director": "克里斯托弗·诺兰 Christopher Nolan",
+    "tags": [
+      "剧情",
+      "科幻",
+      "冒险"
+    ],
+    "source_rating": 9.4,
+    "synopsis": "",
+    "reviews": [],
+    "data_quality": "listing_only"
+  },
+  {
+    "source_subject_id": "1292063",
+    "source_url": "https://movie.douban.com/subject/1292063/",
+    "source_listing_url": "https://movie.douban.com/top250",
+    "source_fetched_at": "2026-12-18T03:05:56.770284+00:00",
+    "title": "美丽人生",
+    "release_year": 1997,
+    "director": "罗伯托·贝尼尼 Roberto Benigni",
+    "tags": [
+      "剧情",
+      "喜剧",
+      "爱情",
+      "战争"
+    ],
+    "source_rating": 9.5,
+    "synopsis": "",
+    "reviews": [],
+    "data_quality": "listing_only"
+  },
+  {
+    "source_subject_id": "1295644",
+    "source_url": "https://movie.douban.com/subject/1295644/",
+    "source_listing_url": "https://movie.douban.com/top250",
+    "source_fetched_at": "2026-12-18T03:05:56.770459+00:00",
+    "title": "这个杀手不太冷",
+    "release_year": 1994,
+    "director": "吕克·贝松 Luc Besson",
+    "tags": [
+      "剧情",
+      "动作",
+      "犯罪"
+    ],
+    "source_rating": 9.4,
+    "synopsis": "",
+    "reviews": [],
+    "data_quality": "listing_only"
+  },
+  {
+    "source_subject_id": "3541415",
+    "source_url": "https://movie.douban.com/subject/3541415/",
+    "source_listing_url": "https://movie.douban.com/top250",
+    "source_fetched_at": "2026-12-18T03:05:56.770641+00:00",
+    "title": "盗梦空间",
+    "release_year": 2010,
+    "director": "克里斯托弗·诺兰 Christopher Nolan",
+    "tags": [
+      "剧情",
+      "科幻",
+      "悬疑",
+      "冒险"
+    ],
+    "source_rating": 9.4,
+    "synopsis": "",
+    "reviews": [],
+    "data_quality": "listing_only"
+  },
+  {
+    "source_subject_id": "1292064",
+    "source_url": "https://movie.douban.com/subject/1292064/",
+    "source_listing_url": "https://movie.douban.com/top250",
+    "source_fetched_at": "2026-12-18T03:05:56.770814+00:00",
+    "title": "楚门的世界",
+    "release_year": 1998,
+    "director": "彼得·威尔 Peter Weir",
+    "tags": [
+      "剧情",
+      "科幻"
+    ],
+    "source_rating": 9.4,
+    "synopsis": "",
+    "reviews": [],
+    "data_quality": "listing_only"
+  }
+]
